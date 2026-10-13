@@ -59,8 +59,8 @@ export default defineConfig({
       includeAssets: ['icons/icon-32.png', 'icons/icon-180.png'],
       manifest: {
         id: MANIFEST_ID,
-        name: '印を押す',
-        short_name: '印を押す',
+        name: 'はんこ押し',
+        short_name: 'はんこ押し',
         description: '書類に、はんこやサインを。Add your seal or signature to a document.',
         lang: 'ja',
         dir: 'ltr',

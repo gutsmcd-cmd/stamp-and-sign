@@ -2,7 +2,7 @@ export type Lang = 'ja' | 'en'
 
 export const dict = {
   ja: {
-    app: '印を押す',
+    app: 'はんこ押し',
     lead: '書類に、はんこやサインを。',
     toggle: 'English',
     stamps: 'はんこ',
