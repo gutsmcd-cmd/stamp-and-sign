@@ -20,7 +20,7 @@ const MIN_W = 0.015
 const MAX_W = 0.7
 const MM = 72 / 25.4 // PDF points per mm
 
-let lang: Lang = 'ja'
+let lang: Lang = 'en'
 let t: Dict = dict.ja
 
 let stamps: Stamp[] = []
