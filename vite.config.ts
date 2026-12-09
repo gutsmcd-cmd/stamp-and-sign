@@ -3,7 +3,7 @@ import { resolve } from 'node:path'
 import { defineConfig, type Plugin } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
-const MANIFEST_ID = '/in-wo-osu/'
+const MANIFEST_ID = '/stamp-and-sign/'
 
 function assertManifestId(): Plugin {
   return {

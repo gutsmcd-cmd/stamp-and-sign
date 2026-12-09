@@ -11,7 +11,7 @@ PDFや書類の写真に、はんこ（印鑑）や手書きサインを押し�
 
 **English:** Put your hanko (personal seal) or a handwritten signature onto a PDF or a photo of a document, then save. Make a round red seal from a surname, draw a signature, or import a photo of a real stamp. PDFs keep their original content; stamps are embedded at the right spot. Free, no ads, no login, works offline. Files never leave your device; only your stamps are stored. Some official documents still require a physical or registered seal.
 
-Live: https://gutsmcd-cmd.github.io/in-wo-osu/
+Live: https://gutsmcd-cmd.github.io/stamp-and-sign/
 
 ## Develop
 
